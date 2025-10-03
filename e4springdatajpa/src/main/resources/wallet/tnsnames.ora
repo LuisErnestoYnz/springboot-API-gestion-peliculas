@@ -1,0 +1,12 @@
+luisdb_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.mx-queretaro-1.oraclecloud.com))(connect_data=(service_name=g66c579aba4a59e_luisdb_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+luisdb_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.mx-queretaro-1.oraclecloud.com))(connect_data=(service_name=g66c579aba4a59e_luisdb_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+luisdb_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.mx-queretaro-1.oraclecloud.com))(connect_data=(service_name=g66c579aba4a59e_luisdb_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+luisdb_tp = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.mx-queretaro-1.oraclecloud.com))(connect_data=(service_name=g66c579aba4a59e_luisdb_tp.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+luisdb_tpurgent = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.mx-queretaro-1.oraclecloud.com))(connect_data=(service_name=g66c579aba4a59e_luisdb_tpurgent.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+
+
